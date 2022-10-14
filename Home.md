@@ -1,3 +1,4 @@
 # Welcome to the PicoOS wiki!
 
-e
+Here You can read docs (if they exist that is) 
+
